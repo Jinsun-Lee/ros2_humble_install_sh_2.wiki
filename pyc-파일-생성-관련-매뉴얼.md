@@ -1,1 +1,0 @@
-- pyc 파일 생성 관련 매뉴얼 [위키](https://github.com/Jinsun-Lee/convert_pyc/wiki)
